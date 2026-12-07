@@ -1,0 +1,9 @@
+dist-newstyle/
+*.hi
+*.o
+.ghc.environment.*
+cabal.project.local
+
+# Keep personal puzzle inputs local; commit examples if desired.
+inputs/*.txt
+!inputs/*-example.txt
